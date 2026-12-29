@@ -58,3 +58,8 @@ _nego/*
 !_nego/out_*.json
 !_nego/_meta.json
 .collect.lock
+health.log
+_fict/*
+!_fict/out_*.json
+!_fict/_meta.json
+!_fict/_local_labels.json

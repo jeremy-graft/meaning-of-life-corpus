@@ -232,6 +232,36 @@ def works_show(
         )
 
 
+@app.command("health")
+def health_cmd(
+    db: str = DB_OPT,
+    record: bool = typer.Option(True, "--record/--no-record",
+                                help="Store a snapshot (off for a read-only peek)."),
+    history: int = typer.Option(0, "--history", help="Also show the last N snapshots."),
+):
+    """Is the corpus still growing? Measures OUTPUT, not whether a task ran."""
+    from distill import health as h
+
+    conn = _conn(db)
+    res = h.check(conn, record=record)
+    typer.echo(f"{res['verdict']}   items={res['now']['items']:,}  "
+               f"comments={res['now']['comments']:,}  "
+               f"transcripts={res['now']['captions']:,}  "
+               f"reply_pairs={res['now']['reply_pairs']:,}  "
+               f"seams={res['now']['seams']}  langs={res['now']['langs']}")
+    for line in res["lines"]:
+        typer.echo("  " + line)
+    if history:
+        typer.echo("")
+        typer.echo("  recent snapshots:")
+        for r in h.history(conn, history):
+            typer.echo(f"    {r['taken_at'][:16]}  items={r['items']:,}  "
+                       f"transcripts={r['captions']:,}")
+    conn.close()
+    if res["verdict"] == "STALLED":
+        raise typer.Exit(code=1)
+
+
 @app.command("harvest-transcripts")
 def harvest_transcripts_cmd(
     db: str = DB_OPT,

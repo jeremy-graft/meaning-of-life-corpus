@@ -1,0 +1,752 @@
+[
+ {
+  "id": "cap_QNl0J4grS_g",
+  "kind": "testimony",
+  "confidence": "low"
+ },
+ {
+  "id": "cap_p6jaClpYRwM",
+  "kind": "testimony",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_nOLtcHtQZA4",
+  "kind": "testimony",
+  "confidence": "low"
+ },
+ {
+  "id": "cap_j92souF67ho",
+  "kind": "instruction",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_F-tO9geeChg",
+  "kind": "testimony",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_j9N6gpnG5D8",
+  "kind": "testimony",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_oktIvzXJ7iM",
+  "kind": "testimony",
+  "confidence": "low"
+ },
+ {
+  "id": "cap_7JKDPdA9uFM",
+  "kind": "testimony",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_DN9CEPrpmm0",
+  "kind": "testimony",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_DVx8z0Oif8s",
+  "kind": "instruction",
+  "confidence": "low"
+ },
+ {
+  "id": "cap_tAcQfn96yFk",
+  "kind": "testimony",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_ZgM-HT1M0B4",
+  "kind": "testimony",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_slqJMEWkjN8",
+  "kind": "testimony",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_7K0xFdJhymc",
+  "kind": "instruction",
+  "confidence": "low"
+ },
+ {
+  "id": "cap_raMFcBJXYqo",
+  "kind": "unclear",
+  "confidence": "low"
+ },
+ {
+  "id": "cap_RYmhZCF9tC4",
+  "kind": "testimony",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_d_9vrTnjNwM",
+  "kind": "instruction",
+  "confidence": "low"
+ },
+ {
+  "id": "cap_Jaep7tUCJ1Q",
+  "kind": "instruction",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_7huu6W09OyU",
+  "kind": "testimony",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_AX9pBr6kfVc",
+  "kind": "testimony",
+  "confidence": "low"
+ },
+ {
+  "id": "cap_uVapUvIpRGY",
+  "kind": "fiction",
+  "confidence": "low"
+ },
+ {
+  "id": "cap_jskG0yVDMLk",
+  "kind": "testimony",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_MPU9HoVhSp8",
+  "kind": "testimony",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_-eRZXgOlKyw",
+  "kind": "fiction",
+  "confidence": "low"
+ },
+ {
+  "id": "cap_rhEBSzh-w9I",
+  "kind": "instruction",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_M5LQ6aN5A04",
+  "kind": "testimony",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_OyCOpl9MdZE",
+  "kind": "instruction",
+  "confidence": "low"
+ },
+ {
+  "id": "cap_bdyYQY9Iqls",
+  "kind": "testimony",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_l5t-nx3mAnk",
+  "kind": "testimony",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_oYOEW5SxCWk",
+  "kind": "testimony",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_yH7Z0hjT7mw",
+  "kind": "instruction",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_RrRzED2vOHA",
+  "kind": "testimony",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_euvBL-VKAyQ",
+  "kind": "instruction",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_WND-E3HEWp0",
+  "kind": "testimony",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_6eCktvGBkeo",
+  "kind": "testimony",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_rCA2a75YMa8",
+  "kind": "testimony",
+  "confidence": "low"
+ },
+ {
+  "id": "cap_QPREb9bnV3I",
+  "kind": "testimony",
+  "confidence": "low"
+ },
+ {
+  "id": "cap_JEFbfwg9dek",
+  "kind": "testimony",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_UibfDUPJAEU",
+  "kind": "unclear",
+  "confidence": "low"
+ },
+ {
+  "id": "cap_T6MeerYuBTU",
+  "kind": "testimony",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_4JUb8Zw7ucw",
+  "kind": "testimony",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_J5n2dzN1joU",
+  "kind": "testimony",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_5ZfaPCwjguk",
+  "kind": "testimony",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_MtEVHv3i5Ec",
+  "kind": "testimony",
+  "confidence": "low"
+ },
+ {
+  "id": "cap_SPAJLKimm9k",
+  "kind": "testimony",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_9XNX73kkQ-Q",
+  "kind": "testimony",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_aI-tACF9LFM",
+  "kind": "testimony",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_TaXl-wkA1jo",
+  "kind": "instruction",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_146CnYbZ3vU",
+  "kind": "testimony",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_fkruu-g1X6o",
+  "kind": "testimony",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_VutjPU05Jn8",
+  "kind": "instruction",
+  "confidence": "low"
+ },
+ {
+  "id": "cap_77Cnza6V8sI",
+  "kind": "testimony",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_3iXyzonvTwI",
+  "kind": "instruction",
+  "confidence": "low"
+ },
+ {
+  "id": "cap_mV0WcD1AgwU",
+  "kind": "testimony",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_ElHX5AzHPGA",
+  "kind": "testimony",
+  "confidence": "low"
+ },
+ {
+  "id": "cap_DMHMOQ_054U",
+  "kind": "instruction",
+  "confidence": "low"
+ },
+ {
+  "id": "cap_jxnKRGlPXXY",
+  "kind": "instruction",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_qnFw7U67cME",
+  "kind": "testimony",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_nqUHTdYCwIs",
+  "kind": "instruction",
+  "confidence": "low"
+ },
+ {
+  "id": "cap_ZwcaFhdjRY4",
+  "kind": "instruction",
+  "confidence": "low"
+ },
+ {
+  "id": "cap_eSWwIQzKsbY",
+  "kind": "testimony",
+  "confidence": "low"
+ },
+ {
+  "id": "cap_0PPzW4tMTB0",
+  "kind": "instruction",
+  "confidence": "low"
+ },
+ {
+  "id": "cap_flIbjBRiyP8",
+  "kind": "testimony",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_BUVjY3CVf_g",
+  "kind": "instruction",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_MmcGIbcaVMc",
+  "kind": "testimony",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_EbSx_FCC-_E",
+  "kind": "testimony",
+  "confidence": "low"
+ },
+ {
+  "id": "cap_vZ0mvBqCLoQ",
+  "kind": "testimony",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_-z6s4CepwnQ",
+  "kind": "testimony",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_9AThycGCakk",
+  "kind": "testimony",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_eh1HWhRpAoQ",
+  "kind": "testimony",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_hY0egS-WcpY",
+  "kind": "testimony",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_QzQhtsTdHhM",
+  "kind": "testimony",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_zs1a8tFsvdc",
+  "kind": "instruction",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_rtkAFn9RWJc",
+  "kind": "testimony",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_bW0NguMGIbE",
+  "kind": "instruction",
+  "confidence": "low"
+ },
+ {
+  "id": "cap_Bg_Q7KYWG1g",
+  "kind": "testimony",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_lCN6FjqDcHg",
+  "kind": "testimony",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_vJNh_A-LlvA",
+  "kind": "testimony",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_8I29niLOgWs",
+  "kind": "instruction",
+  "confidence": "low"
+ },
+ {
+  "id": "cap_ruJWd_m-LgY",
+  "kind": "testimony",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_Q1XINwZdouw",
+  "kind": "testimony",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_kjOs61BtnkM",
+  "kind": "testimony",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_LiKmwF5XcW4",
+  "kind": "testimony",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_czlMz5IhUww",
+  "kind": "testimony",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_6JmslbDU2Mw",
+  "kind": "testimony",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_O2bGjVc3CT4",
+  "kind": "testimony",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_FlqKxMB8gAQ",
+  "kind": "fiction",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_QwlEopfcPQc",
+  "kind": "instruction",
+  "confidence": "low"
+ },
+ {
+  "id": "cap_cavitqRZMuc",
+  "kind": "fiction",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_n3koZitbfGw",
+  "kind": "testimony",
+  "confidence": "low"
+ },
+ {
+  "id": "cap_h5V3dnufa2E",
+  "kind": "fiction",
+  "confidence": "low"
+ },
+ {
+  "id": "cap_HeQQyi_suT8",
+  "kind": "testimony",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_PBQhEtKg6nk",
+  "kind": "instruction",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_wCu_MMexFs0",
+  "kind": "instruction",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_UDoJQyZHdDA",
+  "kind": "instruction",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_sIl9DsEnROc",
+  "kind": "testimony",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_MfFBYvQZ4Pg",
+  "kind": "fiction",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_KyLFryybeJ4",
+  "kind": "testimony",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_NPbsL5-M95M",
+  "kind": "testimony",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_fJGoCtBS6EM",
+  "kind": "testimony",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_uSZy6Ww3e6A",
+  "kind": "testimony",
+  "confidence": "low"
+ },
+ {
+  "id": "cap_24VzgtZwGek",
+  "kind": "testimony",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_0QourfUYnGQ",
+  "kind": "instruction",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_ilU3OYJyIRk",
+  "kind": "testimony",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_fSgVazVwexg",
+  "kind": "testimony",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_UGXuSzj5y80",
+  "kind": "fiction",
+  "confidence": "high"
+ },
+ {
+  "id": "cap__0JRkmztQ8A",
+  "kind": "instruction",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_lIwtZ9Om2eA",
+  "kind": "fiction",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_EVlnAbvEy2E",
+  "kind": "testimony",
+  "confidence": "low"
+ },
+ {
+  "id": "cap__9lvFvjTks8",
+  "kind": "testimony",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_n0OW4GuH3bk",
+  "kind": "unclear",
+  "confidence": "low"
+ },
+ {
+  "id": "cap_9-CG8__m4pA",
+  "kind": "fiction",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_XNhRMFdNV3U",
+  "kind": "testimony",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_HmhL418pk3g",
+  "kind": "fiction",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_-mbvZXoXkjA",
+  "kind": "testimony",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_h2Wyy0IqEZI",
+  "kind": "testimony",
+  "confidence": "low"
+ },
+ {
+  "id": "cap_5hdZEDeDVIw",
+  "kind": "instruction",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_tKQTW0pznPY",
+  "kind": "fiction",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_c658QuGLr58",
+  "kind": "instruction",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_WZJ_jeDrklo",
+  "kind": "testimony",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_xc6DL_emdkA",
+  "kind": "fiction",
+  "confidence": "low"
+ },
+ {
+  "id": "cap_m5ELTFPsS3w",
+  "kind": "fiction",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_un9yC7JWJjo",
+  "kind": "fiction",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_yBRQYQM_1ZM",
+  "kind": "testimony",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_UOZURcmVs1o",
+  "kind": "testimony",
+  "confidence": "low"
+ },
+ {
+  "id": "cap_Zk_6Hl-aygY",
+  "kind": "testimony",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_6OZ-R9brgbM",
+  "kind": "testimony",
+  "confidence": "low"
+ },
+ {
+  "id": "cap_W3_NQqsDgFE",
+  "kind": "testimony",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_3u4h1QUey7E",
+  "kind": "instruction",
+  "confidence": "low"
+ },
+ {
+  "id": "cap_s2kuGIPkItY",
+  "kind": "testimony",
+  "confidence": "low"
+ },
+ {
+  "id": "cap_8xbm3_IWthQ",
+  "kind": "instruction",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_mHacQGHeZH8",
+  "kind": "testimony",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_mnjeAo7ho34",
+  "kind": "instruction",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_yL0HdRov1mA",
+  "kind": "instruction",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_iFbhuGIeV-o",
+  "kind": "testimony",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_kELHZSpVoik",
+  "kind": "testimony",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_3XZCrTfq5vY",
+  "kind": "instruction",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_63ZzojToQKE",
+  "kind": "testimony",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_LRJek6DFJyI",
+  "kind": "instruction",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_M51dSkAVnb4",
+  "kind": "instruction",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_GBbLxklDpD4",
+  "kind": "testimony",
+  "confidence": "low"
+ },
+ {
+  "id": "cap_kfom7NaEKuo",
+  "kind": "fiction",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_JRhZfIVHXCo",
+  "kind": "testimony",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_UnWTbYtRsaU",
+  "kind": "testimony",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_LrkxpCmGnNo",
+  "kind": "fiction",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_tUA_BfuSF78",
+  "kind": "instruction",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_fb5HHZ2I7Qg",
+  "kind": "fiction",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_paM-8wLwAdo",
+  "kind": "instruction",
+  "confidence": "high"
+ },
+ {
+  "id": "cap_2PdefFCa9n0",
+  "kind": "unclear",
+  "confidence": "low"
+ },
+ {
+  "id": "cap_MpuhU72xyiM",
+  "kind": "unclear",
+  "confidence": "low"
+ }
+]
